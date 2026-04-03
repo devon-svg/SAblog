@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Is Costa Rica's Digital Nomad Visa Still Worth It? | StartAbroad</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1a1a1a;
+      background: #fff;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* NAV */
+    nav {
+      background: #fff;
+      border-bottom: 1px solid #e8e8e8;
+      padding: 0 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-logo { font-weight: 700; font-size: 18px; color: #1a1a1a; }
+    .nav-logo span { color: #2a7a5c; }
+    .nav-links { display: flex; gap: 28px; }
+    .nav-links a { text-decoration: none; color: #444; font-size: 14px; }
+    .nav-cta { background: #2a7a5c; color: #fff; padding: 10px 20px; border-radius: 6px; font-size: 14px; font-weight: 600; text-decoration: none; }
+
+    /* HERO */
+    .hero {
+      background: #f7faf9;
+      border-bottom: 1px solid #e4e4e4;
+      padding: 64px 40px 56px;
+    }
+    .hero-inner { max-width: 740px; margin: 0 auto; }
+    .hero-meta { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+    .hero-tag {
+      background: #e8f5ef;
+      color: #2a7a5c;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hero-date { font-size: 13px; color: #999; }
+    .hero-read { font-size: 13px; color: #999; }
+    .hero-dot { color: #ccc; }
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.6px;
+      margin-bottom: 18px;
+      color: #1a1a1a;
+    }
+    .hero-intro {
+      font-size: 18px;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .author-row { display: flex; align-items: center; gap: 12px; }
+    .author-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: #2a7a5c;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 700; font-size: 15px;
+      flex-shrink: 0;
+    }
+    .author-name { font-weight: 600; font-size: 14px; color: #1a1a1a; }
+    .author-title { font-size: 13px; color: #888; }
+
+    /* LAYOUT */
+    .page-layout {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 260px;
+      gap: 64px;
+      padding: 56px 40px;
+    }
+
+    /* ARTICLE BODY */
+    .article-body { min-width: 0; }
+    .article-body p { font-size: 16.5px; color: #3a3a3a; line-height: 1.8; margin-bottom: 20px; }
+    .article-body h2 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: #1a1a1a;
+      margin-top: 48px;
+      margin-bottom: 14px;
+    }
+    .article-body h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+
+    /* TL;DR BOX */
+    .tldr {
+      background: #f7faf9;
+      border: 1px solid #cce8db;
+      border-left: 4px solid #2a7a5c;
+      border-radius: 0 10px 10px 0;
+      padding: 24px 28px;
+      margin: 32px 0;
+    }
+    .tldr-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #2a7a5c;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+    }
+    .tldr-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .tldr-col h4 { font-size: 13px; font-weight: 700; color: #1a1a1a; margin-bottom: 8px; }
+    .tldr-col ul { list-style: none; padding: 0; }
+    .tldr-col li { font-size: 14px; color: #444; padding: 3px 0 3px 16px; position: relative; line-height: 1.5; }
+    .tldr-col li::before { content: "✓"; position: absolute; left: 0; color: #2a7a5c; font-size: 12px; top: 4px; }
+    .tldr-col.skip li::before { content: "—"; color: #aaa; }
+
+    /* BENEFIT CARDS */
+    .benefit-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 28px; }
+    .benefit-card {
+      border: 1px solid #e4e4e4;
+      border-radius: 10px;
+      padding: 18px 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .benefit-card .b-icon {
+      font-size: 20px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .benefit-card .b-title { font-weight: 700; font-size: 14px; color: #1a1a1a; margin-bottom: 4px; }
+    .benefit-card .b-desc { font-size: 13.5px; color: #666; line-height: 1.55; }
+
+    /* TIERS TABLE */
+    .tiers-table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14.5px; }
+    .tiers-table th {
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #aaa;
+      font-weight: 700;
+      padding: 0 16px 12px 0;
+      border-bottom: 2px solid #e8e8e8;
+    }
+    .tiers-table td { padding: 14px 16px 14px 0; border-bottom: 1px solid #f0f0f0; vertical-align: top; color: #3a3a3a; }
+    .tiers-table tr:last-child td { border-bottom: none; }
+    .tier-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .tier-1 { background: #e8f5ef; color: #2a7a5c; }
+    .tier-2 { background: #fff8e6; color: #b07d10; }
+    .tier-3 { background: #fff0f0; color: #c0392b; }
+
+    /* WHO IT'S FOR CARDS */
+    .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0; }
+    .who-card {
+      background: #f7faf9;
+      border: 1px solid #cce8db;
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .who-card .who-title { font-weight: 700; font-size: 15px; color: #1a1a1a; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+    .who-card .who-icon { font-size: 18px; }
+    .who-card .who-desc { font-size: 13.5px; color: #555; line-height: 1.6; }
+
+    /* PROCESS STEPS */
+    .process-steps { margin: 20px 0; }
+    .process-step {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 16px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .process-step:last-child { border-bottom: none; }
+    .step-num {
+      width: 32px; height: 32px;
+      background: #2a7a5c;
+      color: #fff;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .step-title { font-weight: 700; font-size: 15px; color: #1a1a1a; margin-bottom: 3px; }
+    .step-desc { font-size: 14px; color: #666; line-height: 1.6; }
+
+    /* MID-PAGE CTA */
+    .mid-cta {
+      background: #1a3a2a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin: 40px 0;
+    }
+    .mid-cta-text h3 { font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 5px; }
+    .mid-cta-text p { font-size: 14px; color: rgba(255,255,255,0.7); margin: 0; }
+    .mid-cta a { background: #fff; color: #1a3a2a; padding: 11px 22px; border-radius: 6px; font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+
+    /* VERDICT BOX */
+    .verdict {
+      background: #1a3a2a;
+      border-radius: 12px;
+      padding: 32px;
+      margin: 40px 0;
+      color: #fff;
+    }
+    .verdict-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #7dd9b0; margin-bottom: 12px; }
+    .verdict h3 { font-size: 22px; font-weight: 700; margin-bottom: 14px; }
+    .verdict p { font-size: 15px; color: rgba(255,255,255,0.8); line-height: 1.75; margin-bottom: 12px; }
+    .verdict p:last-child { margin-bottom: 0; }
+
+    /* DIVIDER */
+    .divider { height: 1px; background: #efefef; margin: 40px 0; }
+
+    /* SIDEBAR */
+    .sidebar { position: sticky; top: 80px; align-self: start; }
+    .sidebar-card { border: 1px solid #e4e4e4; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+    .sidebar-card-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #aaa; margin-bottom: 14px; }
+    .toc-link { display: block; font-size: 13.5px; color: #555; text-decoration: none; padding: 7px 0; border-bottom: 1px solid #f2f2f2; line-height: 1.4; }
+    .toc-link:last-child { border-bottom: none; padding-bottom: 0; }
+    .toc-link:hover { color: #2a7a5c; }
+    .sidebar-cta { background: #f7faf9; border: 1px solid #cce8db; border-radius: 10px; padding: 20px; text-align: center; }
+    .sidebar-cta p { font-size: 14px; color: #444; margin-bottom: 14px; line-height: 1.6; }
+    .sidebar-cta a { display: block; background: #2a7a5c; color: #fff; padding: 11px 16px; border-radius: 6px; font-weight: 600; font-size: 14px; text-decoration: none; }
+
+    /* BOTTOM CTA */
+    .bottom-cta { background: #f7faf9; border: 1px solid #cce8db; border-radius: 12px; padding: 36px; text-align: center; margin-top: 48px; }
+    .bottom-cta h3 { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+    .bottom-cta p { color: #666; font-size: 15px; margin-bottom: 22px; max-width: 440px; margin-left: auto; margin-right: auto; }
+    .bottom-cta a { background: #2a7a5c; color: #fff; padding: 13px 28px; border-radius: 6px; font-weight: 600; font-size: 15px; text-decoration: none; display: inline-block; }
+
+    /* RELATED POSTS */
+    .related { margin-top: 56px; padding-top: 40px; border-top: 1px solid #efefef; }
+    .related-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #aaa; margin-bottom: 20px; }
+    .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .related-card { border: 1px solid #e4e4e4; border-radius: 10px; overflow: hidden; }
+    .related-card-img { background: #e8f5ef; height: 120px; display: flex; align-items: center; justify-content: center; color: #2a7a5c; font-size: 32px; }
+    .related-card-body { padding: 16px; }
+    .related-card-date { font-size: 12px; color: #aaa; margin-bottom: 6px; }
+    .related-card-title { font-size: 14px; font-weight: 700; color: #1a1a1a; line-height: 1.4; margin-bottom: 6px; }
+    .related-card-excerpt { font-size: 13px; color: #777; line-height: 1.5; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><span>Start</span>Abroad</div>
+  <div class="nav-links">
+    <a href="#">Services</a>
+    <a href="#">Resources</a>
+    <a href="#">About Us</a>
+  </div>
+  <a href="#" class="nav-cta">Get Started</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-meta">
+      <span class="hero-tag">Our Blog</span>
+      <span class="hero-date">October 11, 2024</span>
+      <span class="hero-dot">·</span>
+      <span class="hero-read">5-Minute Read</span>
+    </div>
+    <h1>Is Costa Rica's Digital<br>Nomad Visa Still Worth It?</h1>
+    <p class="hero-intro">If you're a freelancer, entrepreneur, or remote employee considering a move to Costa Rica, you may be wondering: is the Digital Nomad Visa still worth it? At StartAbroad, our answer is a resounding yes — but it depends on your situation.</p>
+    <div class="author-row">
+      <div class="author-avatar">ZG</div>
+      <div>
+        <div class="author-name">Zach Gerth</div>
+        <div class="author-title">Co-Founder, StartAbroad</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE LAYOUT -->
+<div class="page-layout">
+
+  <!-- ARTICLE -->
+  <article class="article-body">
+
+    <!-- TL;DR -->
+    <div class="tldr">
+      <div class="tldr-label">The short answer</div>
+      <div class="tldr-grid">
+        <div class="tldr-col">
+          <h4>Worth it if you...</h4>
+          <ul>
+            <li>Need legal status for your employer</li>
+            <li>Are traveling with family or pets</li>
+            <li>Hold a Tier II or III passport</li>
+            <li>Want to stay longer than 180 days</li>
+          </ul>
+        </div>
+        <div class="tldr-col skip">
+          <h4>May not need it if you...</h4>
+          <ul>
+            <li>Hold a Tier I passport (U.S., Canada, EU)</li>
+            <li>Only plan to stay 90–180 days</li>
+            <li>Travel solo with no dependents</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 1 -->
+    <h2>Why Costa Rica is a Top Destination for Digital Nomads</h2>
+    <p>Costa Rica has long been a favorite among digital nomads, and it's easy to see why. From its stunning natural beauty and high quality of life to its reliable internet speeds and proximity to the U.S. and Canada, this country has it all. Whether you're drawn to the laid-back beach towns or prefer a cooler climate in the mountains, Costa Rica offers an ideal environment for work-life balance.</p>
+    <p>In addition to its natural advantages, Costa Rica boasts a relatively low cost of living and a thriving expat community, making it an attractive option for remote workers seeking adventure and community. But is the Digital Nomad Visa still the best way to make this tropical paradise your home? Let's explore the details.</p>
+
+    <!-- SECTION 2 -->
+    <h2>What is Costa Rica's Digital Nomad Visa?</h2>
+    <p>Costa Rica's Digital Nomad Visa allows remote workers to legally reside in the country for one year, with the option to renew for a second year. It's designed specifically for individuals who work remotely for companies outside of Costa Rica or run their own remote businesses.</p>
+    <p>To qualify, you'll need to prove a monthly income of at least $3,000 if applying alone, or $4,000 if applying with dependents.</p>
+
+    <h3>Key Benefits</h3>
+    <div class="benefit-cards">
+      <div class="benefit-card">
+        <div class="b-icon">📅</div>
+        <div>
+          <div class="b-title">Extended Stay</div>
+          <div class="b-desc">Live in Costa Rica for up to two years — far longer than the standard tourist visa allows.</div>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="b-icon">💰</div>
+        <div>
+          <div class="b-title">Tax Exemption</div>
+          <div class="b-desc">You won't pay local taxes on income earned outside of Costa Rica.</div>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="b-icon">🏦</div>
+        <div>
+          <div class="b-title">Banking Access</div>
+          <div class="b-desc">Open a local Costa Rican bank account, simplifying rent, utilities, and everyday expenses.</div>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="b-icon">⚡</div>
+        <div>
+          <div class="b-title">Simple Process</div>
+          <div class="b-desc">Faster and more affordable than temporary residency — typically secured in just a few months.</div>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="b-icon">🚫</div>
+        <div>
+          <div class="b-title">No Border Runs</div>
+          <div class="b-desc">Forget the hassle of leaving and re-entering the country to renew a tourist visa.</div>
+        </div>
+      </div>
+      <div class="benefit-card">
+        <div class="b-icon">🚗</div>
+        <div>
+          <div class="b-title">Drive Legally</div>
+          <div class="b-desc">Your foreign driver's license is valid for the full term of your visa, not just 90 days.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3 -->
+    <h2>The Big Banking Advantage</h2>
+    <p>One of the most significant perks of the Digital Nomad Visa is the ability to open a local bank account. For expats, this makes managing day-to-day expenses — like rent, utilities, and healthcare — much easier. Plus, you'll gain access to SINPE, Costa Rica's mobile payment platform, which locals use for a wide variety of transactions.</p>
+
+    <!-- SECTION 4 -->
+    <h2>The Digital Nomad Visa Application Process</h2>
+    <p>Applying for Costa Rica's Digital Nomad Visa is a straightforward process, but it can be tricky if you're not familiar with the system.</p>
+
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">1</div>
+        <div>
+          <div class="step-title">Create your online account</div>
+          <div class="step-desc">Set up your account on the TramiteYa government portal.</div>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">2</div>
+        <div>
+          <div class="step-title">Have your pre-application approved</div>
+          <div class="step-desc">Submit and get approval on the initial "Filiation procedure."</div>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">3</div>
+        <div>
+          <div class="step-title">Submit the full application</div>
+          <div class="step-desc">Include your financial solvency documentation and all apostilled documents.</div>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">4</div>
+        <div>
+          <div class="step-title">Attend your in-person appointment</div>
+          <div class="step-desc">Hand over documents including proof of health insurance to an Immigration official. Your DIMEX card typically arrives within 2–3 months.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mid-cta">
+      <div class="mid-cta-text">
+        <h3>Need support with the Digital Nomad Visa?</h3>
+        <p>StartAbroad handles every step — 100% approval rate for qualifying clients.</p>
+      </div>
+      <a href="#">Book a Free Call</a>
+    </div>
+
+    <!-- SECTION 5 -->
+    <h2>Understanding Costa Rica's Immigration Tiers</h2>
+    <p>Before we answer the big question, it's important to understand Costa Rica's immigration tiers — they directly affect how long you can stay and what you'll need to apply.</p>
+
+    <table class="tiers-table">
+      <tr>
+        <th>Tier</th>
+        <th>Countries</th>
+        <th>Tourist Visa Stay</th>
+      </tr>
+      <tr>
+        <td><span class="tier-badge tier-1">Tier I</span></td>
+        <td>U.S., Canada, Western Europe, certain Latin American countries</td>
+        <td>Up to 180 days</td>
+      </tr>
+      <tr>
+        <td><span class="tier-badge tier-2">Tier II</span></td>
+        <td>Ukraine, the Philippines, Turkey, and others</td>
+        <td>30 days</td>
+      </tr>
+      <tr>
+        <td><span class="tier-badge tier-3">Tier III</span></td>
+        <td>India, Nigeria, Jordan, and others</td>
+        <td>30 days (extendable to 90), consular approval required</td>
+      </tr>
+    </table>
+
+    <p>If you're from a Tier III country but have residency or a work permit in a Tier I country, you can still apply for the Digital Nomad Visa — as long as your residency or work permit is valid.</p>
+
+    <!-- SECTION 6 -->
+    <h2>Is the Digital Nomad Visa Still Worth It?</h2>
+    <p>Given that Costa Rica recently extended its tourist visa from 90 to 180 days, some may wonder if the Digital Nomad Visa is still necessary. For many Tier I passport holders, the extension does reduce the urgency. But for plenty of others, the visa remains a clear win.</p>
+
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="who-title"><span class="who-icon">💼</span> Remote Workers Needing Legal Status</div>
+        <div class="who-desc">Some employers require staff to have legal status in their country of residence. The Digital Nomad Visa ensures you're compliant with both local and international employment laws.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-title"><span class="who-icon">👨‍👩‍👧</span> Families &amp; Pet Owners</div>
+        <div class="who-desc">If you have children or pets, taking frequent border runs to renew a tourist visa is inconvenient — and stressful. The Digital Nomad Visa eliminates this entirely.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-title"><span class="who-icon">🌍</span> Tier II &amp; III Nationals</div>
+        <div class="who-desc">If your passport comes from a Tier II or III country, you face shorter stays or stricter entry requirements. The Digital Nomad Visa allows for extended stays without those limitations.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-title"><span class="who-icon">🪪</span> Dual Nationals &amp; Mixed-Nationality Families</div>
+        <div class="who-desc">If you or your dependents hold passports from different tiers, the Digital Nomad Visa simplifies keeping everyone together in Costa Rica for an extended period.</div>
+      </div>
+    </div>
+
+    <!-- VERDICT -->
+    <div class="verdict">
+      <div class="verdict-label">Our Verdict</div>
+      <h3>Yes — for the right person, it's absolutely worth it.</h3>
+      <p>If you're a remote worker looking for stability, traveling with family, or hold a passport with more restrictive entry requirements, this visa can make your life significantly easier. It offers a seamless way to live and work in one of the world's most beautiful countries — free from the stress of constantly renewing a tourist visa.</p>
+      <p>Want to know if it's right for your specific situation? Book a free 15-minute consultation with our team.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- BOTTOM CTA -->
+    <div class="bottom-cta">
+      <h3>StartAbroad is here to help</h3>
+      <p>Sign up for a free consultation to discuss your situation and get personalized guidance on your move to Costa Rica.</p>
+      <a href="#">Book a Free Consultation</a>
+    </div>
+
+    <!-- RELATED POSTS -->
+    <div class="related">
+      <div class="related-label">More from the blog</div>
+      <div class="related-grid">
+        <div class="related-card">
+          <div class="related-card-img">🏖️</div>
+          <div class="related-card-body">
+            <div class="related-card-date">Coming soon</div>
+            <div class="related-card-title">Related post title goes here</div>
+            <div class="related-card-excerpt">A short description of the related post content.</div>
+          </div>
+        </div>
+        <div class="related-card">
+          <div class="related-card-img">🌿</div>
+          <div class="related-card-body">
+            <div class="related-card-date">Coming soon</div>
+            <div class="related-card-title">Related post title goes here</div>
+            <div class="related-card-excerpt">A short description of the related post content.</div>
+          </div>
+        </div>
+        <div class="related-card">
+          <div class="related-card-img">✈️</div>
+          <div class="related-card-body">
+            <div class="related-card-date">Coming soon</div>
+            <div class="related-card-title">Related post title goes here</div>
+            <div class="related-card-excerpt">A short description of the related post content.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </article>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <div class="sidebar-card-label">In this article</div>
+      <a class="toc-link" href="#why-cr">Why Costa Rica for Digital Nomads</a>
+      <a class="toc-link" href="#what-is">What is the Digital Nomad Visa?</a>
+      <a class="toc-link" href="#banking">The Big Banking Advantage</a>
+      <a class="toc-link" href="#process">The Application Process</a>
+      <a class="toc-link" href="#tiers">Understanding Immigration Tiers</a>
+      <a class="toc-link" href="#worth-it">Is It Still Worth It?</a>
+    </div>
+    <div class="sidebar-cta">
+      <p>Ready to start your Digital Nomad Visa application? StartAbroad handles everything.</p>
+      <a href="#">Book a Free Consultation</a>
+    </div>
+  </aside>
+
+</div>
+
+</body>
+</html>
